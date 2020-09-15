@@ -9,3 +9,4 @@
 ## 疑难杂症
 
 - [Adbyby 和 Unblockmusic 冲突](https://github.com/pupboss/openwrt/wiki/%E5%8E%BB%E5%B9%BF%E5%91%8A-%E5%92%8C-Unblockmusic-%E5%86%B2%E7%AA%81)
+- [SoftEther VPN 相关](https://github.com/pupboss/openwrt/wiki/SoftEther-VPN-%E7%9B%B8%E5%85%B3)
